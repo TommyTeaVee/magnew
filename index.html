@@ -2,18 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>IMPILO Magazine</title>
+  <title>IMPILO Magazine | Impilo Digital Media Group</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://co.impilomag.co.za/">
+  <!-- Link previews (WhatsApp, Facebook, LinkedIn, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IMPILO Magazine">
+  <meta property="og:title" content="IMPILO Magazine | Impilo Digital Media Group">
+  <meta property="og:description" content="South African fashion, lifestyle and culture magazine, with event coverage, cinematic advertising, live streaming and talent services.">
+  <meta property="og:url" content="https://co.impilomag.co.za/">
+  <meta property="og:image" content="https://co.impilomag.co.za/media/hero-cover4.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
   <meta
     name="description"
-    content="Impilo Catalogue – a curated collection of designers, brands, and creatives featured in IMPILO Magazine, Jozi Fashion Runway and Impilo Streaming Services."
+    content="IMPILO Magazine by Impilo Digital Media Group: an interactive South African fashion, lifestyle and culture magazine, plus event coverage, cinematic advertising, live streaming and talent services."
   />
-<meta name="keywords" content="Impilo, IMPILO,Impilo Magazine, impilo magazine, ,IMPILO MAGAZINE,  Impilo Digital Media, Impilo Digital Media Group
-media group, Magazine,Fashion ,Talent , Streaming, Runway, Fashion Runway, Coverage, Articles, Magazine, magazine, MAGAZINE,
- IMDG, Streaming, streaming, STREAMING, podcast, Podcast, ImpiloTV, impilotv, IMPILOTV,  " />
 <link rel="manifest" href="./site.webmanifest">
   <!-- Tailwind & DaisyUI -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -80,7 +86,9 @@ media group, Magazine,Fashion ,Talent , Streaming, Runway, Fashion Runway, Cover
       <span>|</span>
       <a href="cookie-policy.html">Cookie Policy</a>
       <span>|</span>
-      <a href="terms.html">Terms & Conditions</a>
+      <a href="tos.html">Terms & Conditions</a>
+      <span>|</span>
+      <a href="settings.html">Cookie settings</a>
     </div>
   </div>
 </div>
@@ -158,7 +166,7 @@ document.addEventListener("DOMContentLoaded", () => {
   <!-- Hero Section / Slider -->
   <section id="home">
     <div id="main-slider" class="owl-carousel owl-theme relative">
-      <div class="relative w-full bg-[url('https://github.com/TommyTeaVee/ImpiloV2/blob/master/cover_pages/cover4.png?raw=true')] bg-no-repeat bg-cover bg-center">
+      <div class="relative w-full bg-[url('./media/hero-cover4.jpg')] bg-no-repeat bg-cover bg-center">
         <div class="bg-overlay grid grid-cols-1 lg:grid-cols-2 py-20 md:py-28 lg:py-32 xl:py-56 px-6 lg:px-12">
           <div class="flex flex-col gap-5 md:gap-8">
             <h2 class="text-4xl font-heading font-bold text-gold">IMPILO Magazine: Latest Issue</h2>
@@ -170,7 +178,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <a href="#subscribe" class="btn bg-primary border border-gold text-gold hover:bg-gold hover:text-black">
                 Subscribe <i class="pl-2 fa-solid fa-star"></i>
               </a>
-              <button class="outline-icon w-10 h-10 border border-gold rounded-full flex items-center justify-center text-gold hover:bg-gold hover:text-black">
+              <button type="button" data-share aria-label="Share IMPILO Magazine" class="outline-icon w-10 h-10 border border-gold rounded-full flex items-center justify-center text-gold hover:bg-gold hover:text-black">
                 <i class="fa-solid fa-share-nodes"></i>
               </button>
             </div>
@@ -178,7 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       </div>
       <!-- Slide 2 -->
-      <div class="relative w-full bg-[url('https://github.com/TommyTeaVee/ImpiloV2/blob/master/cover_pages/cover3.png?raw=true')] bg-no-repeat bg-cover bg-center">
+      <div class="relative w-full bg-[url('./media/hero-cover3.jpg')] bg-no-repeat bg-cover bg-center">
         <div class="bg-overlay grid grid-cols-1 lg:grid-cols-2 py-20 md:py-28 lg:py-32 xl:py-56 px-6 lg:px-12">
           <div class="flex flex-col gap-5 md:gap-8">
             <h2 class="text-4xl font-heading font-bold text-gold">Culture & Creativity</h2>
@@ -202,22 +210,22 @@ document.addEventListener("DOMContentLoaded", () => {
     <h3 class="text-gold font-heading mb-4 text-xl">Past Issues</h3>
     <div id="slider-thumb" class="owl-carousel owl-theme">
       <div class="item" data-index="0">
-        <img src="./media/genesis.jpg" alt="Issue 1" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
+        <img src="./media/genesis.jpg" alt="IMPILO Magazine cover, issue 1" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
       </div>
       <div class="item" data-index="1">
-        <img src="https://raw.githubusercontent.com/TommyTeaVee/ImpiloV2/refs/heads/master/public/cover.png" alt="Issue 2" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
+        <img src="./media/issue-2.jpg" loading="lazy" alt="IMPILO Magazine cover, issue 2" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
       </div>
       <div class="item" data-index="2">
-        <img src="./media/magco.png" alt="Issue 3" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
+        <img src="./media/magco.png" alt="IMPILO Magazine cover, issue 3" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
       </div>
       <div class="item" data-index="3">
-        <img src="https://github.com/TommyTeaVee/ImpiloV2/blob/digital/public/recover.png?raw=true" alt="Issue 4" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
+        <img src="./media/issue-4.jpg" loading="lazy" alt="IMPILO Magazine cover, issue 4" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
       </div>
       <div class="item" data-index="4">
-        <img src="https://github.com/TommyTeaVee/ImpiloV2/blob/wise-K/public/Impilo_cover.png?raw=true" alt="Issue 5" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
+        <img src="./media/issue-5.jpg" loading="lazy" alt="IMPILO Magazine cover, issue 5" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
       </div>
       <div class="item" data-index="5">
-        <img src="./media/mag_cover.png" alt="Issue 6" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
+        <img src="./media/mag_cover.png" alt="IMPILO Magazine cover, issue 6" class="w-64 h-72 object-cover rounded-xl cursor-pointer">
       </div>
     </div>
     <div class="flex flex-row gap-3 pt-4">
@@ -301,7 +309,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <span class="px-3 py-1 rounded-full border border-gold text-gold">Fashion Films</span>
               </div>
 
-              <p> For more information about our cinematic advertising solutions checkout
+              <p> For more information about our cinematic advertising solutions, check out
                  <a  href="./cinematic.html" class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-gradient-to-r from-[#d4af37] to-[#f3d67a] text-black text-xs uppercase tracking-[0.18em] font-semibold hover:scale-105 transition duration-300">
                 <i class="fa-solid fa-arrow-right"></i>
                 Read More
@@ -445,7 +453,7 @@ document.addEventListener("DOMContentLoaded", () => {
               </h3>
 
               <p class="text-sm text-gray-300 leading-7 mb-6">
-                Premium digital runway broadcasting, backstage storytelling and immersive fashion media experiences for your event, talkshow or live performance .
+                Premium digital runway broadcasting, backstage storytelling and immersive fashion media experiences for your event, talk show or live performance.
               </p>
 
               <div class="flex flex-wrap gap-2 mb-7 text-[11px]">
@@ -744,7 +752,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <!-- CTA -->
         <div class="flex flex-wrap gap-5 pt-4">
 
-          <a href="./coverage-booking.html"
+          <a href="./contact.html?service=coverage"
             class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#d4af37] to-[#f3d67a] text-black text-xs uppercase tracking-[0.18em] font-semibold hover:scale-105 transition duration-300"
           >
             <i class="fa-solid fa-calendar-check"></i>
@@ -1181,7 +1189,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   </form>
 
-  <div id="toastContainer" class="fixed top-6 right-6 z-50 flex flex-col gap-3"></div>
 </section>
 
 
@@ -1253,7 +1260,7 @@ document.addEventListener("DOMContentLoaded", () => {
     <div class="flex flex-col items-center gap-4">
       <img src="./media/impilo_logo.png" width="60" height="60" alt="IMPILO Logo">
       <h3 class="text-gold font-heading text-lg sm:text-xl">Impilo Digital Media Group</h3>
-      <p class="text-secondary text-xs sm:text-sm">&copy; 2025 IMPILO Magazine. All rights reserved.</p>
+      <p class="text-secondary text-xs sm:text-sm">&copy; <span data-year>2026</span> IMPILO Magazine. All rights reserved.</p>
       <div class="flex gap-5 mt-3 text-lg text-gold">
         <a href="https://facebook.com/impilomag" target="_blank"><i class="fab fa-facebook"></i></a>
         <a href="https://instagram.com/impilomag" target="_blank"><i class="fab fa-instagram"></i></a>
@@ -1270,6 +1277,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   <!-- Scripts -->
   <script src="./script.js"></script>
+  <script src="./js/site-fixes.js"></script>
   <!-- include cookie modal here -->
 <div w3-include-html="./cookie-modal.html"></div>
 <div w3-include-html="./banner-modal.html"></div>

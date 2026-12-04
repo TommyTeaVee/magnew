@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact & Bookings | IMPILO Magazine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact IMPILO Magazine and Impilo Digital Media Group: event coverage bookings, advertising, cinematic campaigns, talent applications, live streaming and editorial enquiries.">
+  <link rel="canonical" href="https://co.impilomag.co.za/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IMPILO Magazine">
+  <meta property="og:title" content="Contact & Bookings | IMPILO Magazine">
+  <meta property="og:description" content="Book coverage, advertise, apply as talent or ask us anything.">
+  <meta property="og:url" content="https://co.impilomag.co.za/contact.html">
+  <meta property="og:image" content="https://co.impilomag.co.za/media/hero-cover4.jpg">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.0.4/dist/full.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { primary: '#000000', secondary: '#ffffff', gold: '#d4af37' },
+          fontFamily: { heading: ['Playfair Display', 'serif'], body: ['Montserrat', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    label span.req { color: #d4af37; }
+    input, select, textarea { font-size: 16px; } /* no zoom on iPhone */
+  </style>
+</head>
+<body class="bg-primary text-secondary font-body min-h-screen">
+
+  <header class="flex items-center justify-between px-4 sm:px-6 lg:px-20 py-4 bg-black border-b border-gold sticky top-0 z-50">
+    <a href="./index.html" class="flex items-center gap-3">
+      <img src="./media/impilo_logo.png" width="48" height="48" alt="IMPILO Logo">
+      <div class="leading-tight">
+        <span class="block text-lg sm:text-xl font-heading text-gold">IMPILO Magazine</span>
+        <span class="block text-[11px] text-gray-300 uppercase tracking-[0.18em]">Impilo Digital Media Group</span>
+      </div>
+    </a>
+    <a href="./index.html" class="text-sm text-gold hover:underline">← Back to home</a>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 lg:py-16">
+    <p class="text-gold uppercase tracking-[0.25em] text-xs mb-3">Contact &amp; bookings</p>
+    <h1 class="font-heading text-4xl sm:text-5xl text-white mb-4">Let's work together</h1>
+    <p class="text-gray-300 max-w-2xl mb-10">
+      Book event coverage, advertise in the magazine, commission a campaign film, apply as talent or ask us anything.
+      Fill in the form and send it on WhatsApp or by email, whichever suits you. We usually reply within one working day.
+    </p>
+
+    <div class="grid gap-10 lg:grid-cols-[1fr_320px]">
+      <!-- The form builds a message and opens WhatsApp or your email app with it filled in.
+           Nothing is stored on this website. -->
+      <form id="contactForm" class="grid gap-5" novalidate>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <label class="grid gap-2">
+            <span class="text-sm">Your name <span class="req">*</span></span>
+            <input id="cName" name="name" type="text" autocomplete="name" required
+                   class="input input-bordered bg-black border-gold/50 focus:border-gold w-full">
+          </label>
+          <label class="grid gap-2">
+            <span class="text-sm">Email</span>
+            <input id="cEmail" name="email" type="email" autocomplete="email"
+                   class="input input-bordered bg-black border-gold/50 focus:border-gold w-full">
+          </label>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <label class="grid gap-2">
+            <span class="text-sm">Phone / WhatsApp</span>
+            <input id="cPhone" name="phone" type="tel" autocomplete="tel"
+                   class="input input-bordered bg-black border-gold/50 focus:border-gold w-full">
+          </label>
+          <label class="grid gap-2">
+            <span class="text-sm">What is it about? <span class="req">*</span></span>
+            <select id="cService" name="service" required
+                    class="select select-bordered bg-black border-gold/50 focus:border-gold w-full">
+              <option value="coverage">Event coverage booking</option>
+              <option value="advertising">Advertising in the magazine</option>
+              <option value="cinematic">Cinematic advertising / campaign film</option>
+              <option value="streaming">Live streaming (Brevity)</option>
+              <option value="talent">Talent / model application</option>
+              <option value="catalogue">Catalogue listing (designers &amp; brands)</option>
+              <option value="editorial">Story idea / editorial / press</option>
+              <option value="other">Something else</option>
+            </select>
+          </label>
+        </div>
+
+        <label id="dateRow" class="grid gap-2">
+          <span class="text-sm">Event date (if you have one)</span>
+          <input id="cDate" name="date" type="date"
+                 class="input input-bordered bg-black border-gold/50 focus:border-gold w-full sm:w-64">
+        </label>
+
+        <label class="grid gap-2">
+          <span class="text-sm">Message <span class="req">*</span></span>
+          <textarea id="cMessage" name="message" rows="6" required
+                    placeholder="Tell us about your event, brand or idea: where, when, what you need."
+                    class="textarea textarea-bordered bg-black border-gold/50 focus:border-gold w-full"></textarea>
+        </label>
+
+        <p id="talentNote" class="hidden text-sm text-gray-300 border border-gold/40 rounded-lg p-4">
+          Talent applications: please include your age and city, and send a headshot and a full-length photo
+          (attach them in WhatsApp or the email that opens).
+        </p>
+
+        <p id="formError" class="hidden text-sm text-red-400" role="alert"></p>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button type="button" data-send="whatsapp"
+                  class="btn bg-[#25D366] hover:bg-[#1ebe5a] text-black border-none font-bold">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Send on WhatsApp
+          </button>
+          <button type="button" data-send="email"
+                  class="btn bg-gold hover:bg-white text-black border-none font-bold">
+            <i class="fa-solid fa-envelope"></i> Send by email
+          </button>
+        </div>
+        <p class="text-xs text-gray-400">
+          Sending opens WhatsApp or your email app with your message filled in; nothing is stored on this website.
+          See our <a class="text-gold underline" href="./privacy-policy.html">Privacy Policy</a>.
+        </p>
+      </form>
+
+      <aside class="grid gap-4 content-start">
+        <div class="border border-gold/40 rounded-xl p-5">
+          <h2 class="font-heading text-gold text-xl mb-3">Reach us directly</h2>
+          <ul class="grid gap-3 text-sm">
+            <li><i class="fa-solid fa-envelope text-gold w-5"></i>
+              <a class="hover:text-gold" href="mailto:info@impilomag.co.za">info@impilomag.co.za</a></li>
+            <li><i class="fa-solid fa-user-group text-gold w-5"></i>
+              <a class="hover:text-gold" href="mailto:agency@impilomag.co.za">agency@impilomag.co.za</a>
+              <span class="text-gray-400">(talent)</span></li>
+            <li><i class="fa-brands fa-whatsapp text-gold w-5"></i>
+              <a class="hover:text-gold" href="https://wa.me/27688542416">+27 68 854 2416</a></li>
+            <li><i class="fa-solid fa-location-dot text-gold w-5"></i> Johannesburg, South Africa</li>
+          </ul>
+        </div>
+        <div class="border border-gold/40 rounded-xl p-5">
+          <h2 class="font-heading text-gold text-xl mb-3">Follow IMPILO</h2>
+          <div class="flex gap-4 text-2xl text-gold">
+            <a href="https://instagram.com/impilomag" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com/impilomag" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.tiktok.com/@impilomag" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://youtube.com/@impilomag" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="border border-gold/40 rounded-xl p-5 text-sm text-gray-300">
+          Advertising packages are on our <a class="text-gold underline" href="./rate_card.html">rate card</a>.
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="bg-black border-t border-gold py-8 text-center px-4 text-xs text-gray-400">
+    <p class="mb-2">&copy; <span data-year>2026</span> Impilo Digital Media Group. All rights reserved.</p>
+    <a href="privacy-policy.html" class="text-gold">Privacy Policy</a> |
+    <a href="cookie-policy.html" class="text-gold">Cookie Policy</a> |
+    <a href="tos.html" class="text-gold">Terms &amp; Conditions</a>
+  </footer>
+
+  <script>
+    (function () {
+      const WHATSAPP = "27688542416";
+      const LABELS = {
+        coverage: "Event coverage booking", advertising: "Advertising in the magazine",
+        cinematic: "Cinematic advertising", streaming: "Live streaming (Brevity)",
+        talent: "Talent / model application", catalogue: "Catalogue listing",
+        editorial: "Story idea / editorial / press", other: "General enquiry",
+      };
+      const $ = (id) => document.getElementById(id);
+      const service = $("cService");
+
+      // Buttons elsewhere on the site link here as contact.html?service=coverage (etc.)
+      const asked = new URLSearchParams(location.search).get("service");
+      if (asked && LABELS[asked]) service.value = asked;
+
+      function syncService() {
+        const v = service.value;
+        $("talentNote").classList.toggle("hidden", v !== "talent");
+        $("dateRow").classList.toggle("hidden", !["coverage", "streaming", "cinematic", "other"].includes(v));
+      }
+      service.addEventListener("change", syncService);
+      syncService();
+
+      function buildMessage() {
+        const name = $("cName").value.trim();
+        const email = $("cEmail").value.trim();
+        const phone = $("cPhone").value.trim();
+        const msg = $("cMessage").value.trim();
+        const date = $("dateRow").classList.contains("hidden") ? "" : $("cDate").value;
+        const err = $("formError");
+
+        const problems = [];
+        if (!name) problems.push("your name");
+        if (!msg) problems.push("a message");
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) problems.push("a valid email address");
+        if (problems.length) {
+          err.textContent = "Please add " + problems.join(" and ") + ".";
+          err.classList.remove("hidden");
+          return null;
+        }
+        err.classList.add("hidden");
+
+        const subject = `${LABELS[service.value]} – ${name}`;
+        const lines = [
+          `${LABELS[service.value]}`,
+          "",
+          `Name: ${name}`,
+          email ? `Email: ${email}` : null,
+          phone ? `Phone: ${phone}` : null,
+          date ? `Event date: ${date}` : null,
+          "",
+          msg,
+        ].filter((l) => l !== null);
+        return { subject, body: lines.join("\n"), talent: service.value === "talent" };
+      }
+
+      document.querySelectorAll("[data-send]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const m = buildMessage();
+          if (!m) return;
+          if (btn.dataset.send === "whatsapp") {
+            window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m.body)}`, "_blank", "noopener");
+          } else {
+            const to = m.talent ? "agency@impilomag.co.za" : "info@impilomag.co.za";
+            window.location.href =
+              `mailto:${to}?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.body)}`;
+          }
+        });
+      });
+    })();
+  </script>
+  <script src="./js/site-fixes.js"></script>
+</body>
+</html>
