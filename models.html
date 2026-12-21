@@ -1,201 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="canonical" href="https://co.impilomag.co.za/models.html" />
   <meta charset="UTF-8" />
-  <title>Models | IMPILO Modelling Agency</title>
+  <link rel="canonical" href="https://co.impilomag.co.za/models.html" />
+  <title>Impilo Models | Featured in Impilo Magazine</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta
-    name="description"
-    content="Impilo Catalogue – a curated collection of designers, brands, and creatives featured in IMPILO Magazine, Jozi Fashion Runway and Impilo Streaming Services."
-  />
+  <meta name="description" content="Models featured in Impilo Magazine: runway, editorial, commercial and pageant talent from South Africa and beyond." />
   <link href="https://cdn.jsdelivr.net/npm/daisyui@4.0.4/dist/full.min.css" rel="stylesheet" type="text/css" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: '#000000',
-            secondary: '#ffffff',
-            gold: '#d4af37',
-          },
-          fontFamily: {
-            heading: ['Playfair Display', 'serif'],
-            body: ['Montserrat', 'sans-serif'],
-          },
-        },
-      },
-    };
+    tailwind.config = { theme: { extend: {
+      colors: { primary: '#000000', secondary: '#ffffff', gold: '#d4af37' },
+      fontFamily: { heading: ['Playfair Display', 'serif'], body: ['Montserrat', 'sans-serif'] },
+    } } };
   </script>
-
   <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="./favicon.ico" />
+  <style>
+    .impilo-model-card img { transition: transform .5s; }
+    .impilo-model-card:hover img { transform: scale(1.05); }
+    .impilo-skeleton { background: linear-gradient(90deg, #171717 25%, #222 50%, #171717 75%); background-size: 200% 100%; animation: impiloShimmer 1.4s infinite; }
+    @keyframes impiloShimmer { to { background-position: -200% 0; } }
+  </style>
 </head>
 <body class="bg-primary text-secondary font-body">
-  <!-- HEADER -->
   <header class="flex items-center justify-between px-4 sm:px-6 lg:px-20 py-4 bg-black border-b border-gold sticky top-0 z-50">
-    <div class="flex items-center gap-3">
-      <img src="./media/impilo_logo.png" alt="Impilo Logo"
-           class="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-gold" />
+    <a href="./index.html" class="flex items-center gap-3">
+      <img src="./media/impilo_logo.png" alt="Impilo" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-gold" />
       <div>
-        <h1 class="text-xl sm:text-2xl font-heading text-gold leading-tight">IMPILO Modelling Agency</h1>
-        <p class="text-xs text-gray-300 hidden sm:block">Model Roster</p>
+        <p class="text-xl sm:text-2xl font-heading text-gold leading-tight">IMPILO Models</p>
+        <p class="text-xs text-gray-300 hidden sm:block">Featured in Impilo Magazine</p>
       </div>
-    </div>
-
-    <a href="./index.html#modelling" class="text-xs sm:text-sm text-gold hover:underline">
-      Back to IMPILO
     </a>
+    <nav class="flex items-center gap-4 text-xs sm:text-sm">
+      <a href="./index.html" class="text-gold hover:underline">Back to IMPILO</a>
+      <a href="./contact.html" class="text-gray-300 hover:text-gold">Contact</a>
+    </nav>
   </header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
     <section class="mb-8 text-center max-w-3xl mx-auto">
-      <h2 class="text-3xl sm:text-4xl font-heading text-gold mb-3">Our Models</h2>
+      <p class="text-xs tracking-[0.25em] text-gold uppercase mb-2">Impilo Models</p>
+      <h1 class="text-3xl sm:text-5xl font-heading text-white mb-3">The faces of Impilo</h1>
       <p class="text-sm sm:text-base text-gray-300">
-        A curated roster of fashion, editorial, commercial, beauty, swimwear and lifestyle models represented by IMPILO.
+        Runway, editorial, commercial and pageant talent featured in Impilo Magazine.
+        Want to be next? <a href="https://apply.impilomag.co.za" class="text-gold underline">Apply to be featured</a>.
       </p>
     </section>
 
-    <!-- Filters -->
-    <section class="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-      <div class="w-full sm:w-1/2">
-        <label for="modelSearch" class="block text-xs text-gray-400 uppercase tracking-wide mb-1">
-          Search models
-        </label>
-        <input id="modelSearch" type="text" placeholder="Search by name or style..."
-               class="w-full px-3 py-2 rounded-md border border-gray-700 bg-black text-sm focus:outline-none focus:ring-1 focus:ring-gold" />
+    <div class="mb-8 max-w-md mx-auto">
+      <label for="modelSearch" class="sr-only">Search models</label>
+      <input id="modelSearch" type="search" placeholder="Search by name or style..."
+             class="w-full px-3 py-2 rounded-md border border-gray-700 bg-black text-sm focus:outline-none focus:ring-1 focus:ring-gold" />
+    </div>
+
+    <!-- Filled from the CMS: every published article in the "Model Editorial" layout (GET /api/models) -->
+    <section aria-label="Models" aria-live="polite">
+      <div id="impiloModelGrid" class="grid gap-x-6 gap-y-10 grid-cols-2 lg:grid-cols-3">
+        <div class="aspect-[3/4] rounded-xl impilo-skeleton"></div>
+        <div class="aspect-[3/4] rounded-xl impilo-skeleton"></div>
+        <div class="aspect-[3/4] rounded-xl impilo-skeleton hidden lg:block"></div>
       </div>
-
-      <div class="flex flex-wrap gap-2 text-xs sm:text-sm justify-start sm:justify-end">
-        <button class="filter-chip active" data-filter="all">All</button>
-        <button class="filter-chip" data-filter="female">Female</button>
-        <button class="filter-chip" data-filter="male">Male</button>
-        <button class="filter-chip" data-filter="androgynous">Androgynous</button>
-        <button class="filter-chip" data-filter="commercial">Commercial</button>
-        <button class="filter-chip" data-filter="editorial">Editorial</button>
-        <button class="filter-chip" data-filter="runway">Runway</button>
-      </div>
-    </section>
-<p class="text-xs text-gray-400 text-center mb-4">
-  Looking for male / androgynous talent only?
-  <a href="./models-men.html" class="text-gold underline">View guys roster</a>
-</p>
-    <!-- Grid -->
-    <section aria-label="Model grid">
-      <div id="modelGrid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-
-        <article class="model-card"
-                 data-gender="female"
-                 data-tags="fashion editorial swimwear beauty"
-                 data-name="Anele M">
-         <a href="./model-anele.html" class="block">
-            <div class="model-img-wrapper">
-              <img src="https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/models_pot/72.jpg?text=Anele+M?text=Anele+M"
-                   alt="Model Anele M" loading="lazy" />
-            </div>
-            <div class="model-body">
-              <h3 class="model-name">Anele M</h3>
-              <p class="model-meta">Female · Editorial · Swimwear · Beauty</p>
-              <p class="model-location">Johannesburg · South Africa</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="model-card"
-                 data-gender="male"
-                 data-tags="runway streetwear sportswear"
-                 data-name="Lebo K">
-          <a href="./model-lebo.html" class="block">
-            <div class="model-img-wrapper">
-              <img src="https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/models_pot/38.jpg?text=Lebo+K"
-                   alt="Model Lebo K" loading="lazy" />
-            </div>
-            <div class="model-body">
-              <h3 class="model-name">Lebo K</h3>
-              <p class="model-meta">Male · Runway · Streetwear · Sportswear</p>
-              <p class="model-location">Johannesburg · South Africa</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="model-card"
-                 data-gender="female"
-                 data-tags="commercial cosmetics lingerie"
-                 data-name="Naleen S">
-          <a href="./model-naledi.html" class="block">
-            <div class="model-img-wrapper">
-              <img src="https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/models_pot/57.jpg?text=Naleen+S"
-                   alt="Model Naleen S" loading="lazy" />
-            </div>
-            <div class="model-body">
-              <h3 class="model-name">Naleen S</h3>
-              <p class="model-meta">Female · Commercial · Beauty · Lingerie (tasteful)</p>
-              <p class="model-location">Cape Town · South Africa</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="model-card"
-                 data-gender="androgynous"
-                 data-tags="streetwear editorial fashion"
-                 data-name="Kai J">
-          <a href="./model-kai.html" class="block">
-            <div class="model-img-wrapper">
-              <img src="https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/models_port/210.jpg?text=Kai+J"
-                   alt="Model Kai J" loading="lazy" />
-            </div>
-            <div class="model-body">
-              <h3 class="model-name">Kai J</h3>
-              <p class="model-meta">Androgynous · Streetwear · Editorial</p>
-              <p class="model-location">Durban · South Africa</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="model-card"
-                 data-gender="female"
-                 data-tags="runway fashion summer swimwear"
-                 data-name="Thando P">
-          <a href="./model-portfolio.html" class="block">
-            <div class="model-img-wrapper">
-              <img src="https://via.placeholder.com/900x1200.png?text=Thando+P"
-                   alt="Model Thando P" loading="lazy" />
-            </div>
-            <div class="model-body">
-              <h3 class="model-name">Thando P</h3>
-              <p class="model-meta">Female · Runway · Summer · Swimwear</p>
-              <p class="model-location">Johannesburg · South Africa</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="model-card"
-                 data-gender="male"
-                 data-tags="commercial sportswear fashion"
-                 data-name="Sizwe L">
-          <a href="./model-sizwe.html" class="block">
-            <div class="model-img-wrapper">
-              <img src="https://pub-3b74daf955444cf484ba5da4777ce1ec.r2.dev/assets/models_port/74.jpg?text=Sizwe+L"
-                   alt="Model Sizwe L" loading="lazy" />
-            </div>
-            <div class="model-body">
-              <h3 class="model-name">Sizwe L</h3>
-              <p class="model-meta">Male · Commercial · Sportswear · Fashion</p>
-              <p class="model-location">Pretoria · South Africa</p>
-            </div>
-          </a>
-        </article>
-
-      </div>
+      <p id="modelsMessage" class="hidden text-center text-gray-400 py-10"></p>
+      <noscript><p class="text-center text-gray-400 py-10">See our models on <a class="text-gold underline" href="https://impilomag.co.za">impilomag.co.za</a>.</p></noscript>
     </section>
 
-    <section class="mt-12 border-t border-gold pt-6 text-xs text-gray-400 flex flex-col sm:flex-row justify-between gap-2">
-      <p>&copy; 2025 IMPILO Modelling Agency · Part of Impilo Digital Media Group.</p>
-      <a href="./privacy.html" class="underline hover:text-gold">Privacy & Ad Policy</a>
+    <section class="mt-16 rounded-2xl border border-gold p-8 text-center bg-gradient-to-br from-neutral-900 to-black">
+      <h2 class="font-heading text-3xl text-gold mb-2">Want to be featured in the next issue?</h2>
+      <p class="text-gray-300 text-sm max-w-xl mx-auto mb-5">Impilo is always looking for new faces: runway, editorial, commercial and fitness models across South Africa and beyond.</p>
+      <a href="https://apply.impilomag.co.za" class="inline-block px-6 py-3 border border-gold text-gold hover:bg-gold hover:text-black transition">Apply now →</a>
+    </section>
+
+    <section class="mt-14 border-t border-gold pt-6 text-xs text-gray-400 flex flex-col sm:flex-row justify-between gap-2">
+      <p>&copy; 2026 IMPILO · Part of Impilo Digital Media Group.</p>
+      <p><a href="./contact.html" class="underline hover:text-gold">Book a model</a> · <a href="./privacy-policy.html" class="underline hover:text-gold">Privacy</a></p>
     </section>
   </main>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script src="./script.js"></script>
+  <script>
+    (function () {
+      var grid = document.getElementById('impiloModelGrid');
+      var msg = document.getElementById('modelsMessage');
+      var search = document.getElementById('modelSearch');
+      var models = [];
+
+      function esc(s) {
+        return String(s || '').replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+      function safeUrl(u) { return /^https:\/\//.test(u || '') ? u : ''; }
+
+      function render() {
+        var q = (search.value || '').trim().toLowerCase();
+        var list = models.filter(function (m) { return !q || (m.name + ' ' + m.subtitle).toLowerCase().indexOf(q) >= 0; });
+        grid.innerHTML = list.map(function (m) {
+          var photo = safeUrl(m.photo);
+          return '<article class="impilo-model-card">' +
+            '<a href="' + esc(safeUrl(m.url)) + '" class="block group">' +
+              '<div class="aspect-[3/4] overflow-hidden rounded-xl border border-gold/40 bg-neutral-900">' +
+                (photo ? '<img src="' + esc(photo) + '" alt="' + esc(m.name) + ', featured in Impilo Magazine" loading="lazy" class="w-full h-full object-cover" />' : '') +
+              '</div>' +
+              '<div class="pt-3">' +
+                '<h3 class="font-heading text-xl text-gold">' + esc(m.name) + '</h3>' +
+                '<p class="text-xs text-gray-300 mt-1">' + esc(m.subtitle) + '</p>' +
+                '<p class="text-xs text-gold/80 mt-2">Read the feature →</p>' +
+              '</div>' +
+            '</a></article>';
+        }).join('');
+        msg.classList.toggle('hidden', list.length > 0);
+        if (!list.length) msg.textContent = models.length ? 'No models match that search.' : 'New models are on their way. Check back soon.';
+      }
+
+      fetch('/api/models', { headers: { Accept: 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (data) { models = data.models || []; render(); })
+        .catch(function () {
+          grid.innerHTML = '';
+          msg.classList.remove('hidden');
+          msg.innerHTML = 'Models could not load right now. See them on <a class="text-gold underline" href="https://impilomag.co.za">impilomag.co.za</a>.';
+        });
+      search.addEventListener('input', render);
+    })();
+  </script>
 </body>
 </html>
