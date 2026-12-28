@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>IMPILO Magazine | Impilo Digital Media Group</title>
+  <title>IMPILO Magazine | Impilo Digital Media</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://co.impilomag.co.za/" />
   <!-- Link previews (WhatsApp, Facebook, LinkedIn, X) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="IMPILO Magazine">
-  <meta property="og:title" content="IMPILO Magazine | Impilo Digital Media Group">
+  <meta property="og:title" content="IMPILO Magazine | Impilo Digital Media">
   <meta property="og:description" content="South African fashion, lifestyle and culture magazine, with event coverage, cinematic advertising, live streaming and talent services.">
   <meta property="og:url" content="https://co.impilomag.co.za/">
   <meta property="og:image" content="https://co.impilomag.co.za/media/hero-cover4.jpg">
@@ -18,7 +18,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
   <meta
     name="description"
-    content="IMPILO Magazine by Impilo Digital Media Group: an interactive South African fashion, lifestyle and culture magazine, plus event coverage, cinematic advertising, live streaming and talent services."
+    content="IMPILO Magazine by Impilo Digital Media: an interactive South African fashion, lifestyle and culture magazine, plus event coverage, cinematic advertising, live streaming and talent services."
   />
 <link rel="manifest" href="./site.webmanifest">
   <!-- Tailwind & DaisyUI -->
@@ -130,7 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="leading-tight">
         <h1 class="text-xl sm:text-2xl font-heading text-gold">IMPILO Magazine</h1>
         <p class="text-[11px] sm:text-xs text-gray-300 uppercase tracking-[0.18em]">
-          Impilo Digital Media Group
+          Impilo Digital Media
         </p>
       </div>
     </a>
@@ -1260,24 +1260,7 @@ document.addEventListener("DOMContentLoaded", () => {
 </section>
 
   <!-- Footer -->
-  <footer class="bg-black border-t border-gold py-10 sm:py-12 text-center px-4">
-    <div class="flex flex-col items-center gap-4">
-      <img src="./media/impilo_logo.png" width="60" height="60" alt="IMPILO Logo">
-      <h3 class="text-gold font-heading text-lg sm:text-xl">Impilo Digital Media Group</h3>
-      <p class="text-secondary text-xs sm:text-sm">&copy; <span data-year>2026</span> IMPILO Magazine. All rights reserved.</p>
-      <div class="flex gap-5 mt-3 text-lg text-gold">
-        <a href="https://facebook.com/impilomag" target="_blank"><i class="fab fa-facebook"></i></a>
-        <a href="https://instagram.com/impilomag" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://twitter.com/impilomag" target="_blank"><i class="fab fa-x-twitter"></i></a>
-        <a href="https://www.youtube.com/@impilomag" target="_blank"><i class="fab fa-youtube"></i></a>
-      </div>
-         <div class="text-xs text-gray-400 space-x-2">
-      <a href="privacy-policy.html" class="link link-warning text-gold">Privacy Policy</a> |
-      <a href="cookie-policy.html" class="link link-warning text-gold">Cookie Policy</a> |
-      <a href="tos.html" class="link link-warning text-gold">Terms & Conditions</a>
-    </div>
-    </div>
-  </footer>
+  <div id="site-footer"></div>
 
   <!-- Scripts -->
   <script src="./script.js"></script>
@@ -1285,5 +1268,6 @@ document.addEventListener("DOMContentLoaded", () => {
   <!-- include cookie modal here -->
 <div w3-include-html="./cookie-modal.html"></div>
 <div w3-include-html="./banner-modal.html"></div>
+<script src="/js/site-chrome.js" defer></script>
 </body>
 </html>
